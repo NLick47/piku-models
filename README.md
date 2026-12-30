@@ -10,8 +10,7 @@ Piku 的远程模型列表。改 `catalog/models.source.json`，push 后 CI 自�
   "sourceId": "piku-official",
   "defaults": {
     "roles": {
-      "text": "siliconflow-qwen3-8b",
-      "image": "gemini-image-manga"
+      "text": "siliconflow-qwen3-8b"
     },
     "params": { "temperature": 0.2 },
     "prompts": { "single": { "zh": "..." }, "batch": { "zh": "..." }, "novel": { "zh": "..." } }
@@ -27,17 +26,6 @@ Piku 的远程模型列表。改 `catalog/models.source.json`，push 后 CI 自�
       "keyEnv": "SILICONFLOW_API_KEY",
       "hint": "",
       "roles": ["text"]
-    },
-    {
-      "id": "gemini-image-manga",
-      "label": "Gemini Image",
-      "baseUrlEnv": "GEMINI_MANGA_BASE_URL",
-      "model": "gemini-image",
-      "free": false,
-      "verified": true,
-      "keyEnv": "GEMINI_MANGA_KEY",
-      "hint": "图像级漫画翻译（擦除原文→翻译→写回）",
-      "roles": ["image"]
     }
   ]
 }
